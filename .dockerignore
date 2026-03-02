@@ -1,0 +1,11 @@
+bin/
+web/target/
+web/.mvn/wrapper/maven-wrapper.jar
+.git
+.gitignore
+.vscode
+.claude
+.idea
+*.md
+estimate_report*.txt
+bad_data.csv

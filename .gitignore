@@ -1,0 +1,30 @@
+# Compiled classes
+bin/
+*.class
+
+# Maven build output
+web/target/
+web/.mvn/wrapper/maven-wrapper.jar
+
+# IDE
+.vscode/
+.idea/
+*.iml
+.classpath
+.project
+.settings/
+
+# Claude Code
+.claude/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Test artifacts
+estimate_report*.txt
+bad_data.csv
+
+# Environment / secrets
+.env
+*.env
